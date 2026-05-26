@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(mv /Users/alexprinsen/playground/stopdots/tmp-init/* /Users/alexprinsen/playground/stopdots/)",
+      "Bash(mv /Users/alexprinsen/playground/stopdots/tmp-init/.* /Users/alexprinsen/playground/stopdots/)",
+      "Bash(rmdir /Users/alexprinsen/playground/stopdots/tmp-init)",
+      "Bash(npm install *)",
+      "Bash(rm -rf /Users/alexprinsen/playground/stopdots/src/assets /Users/alexprinsen/playground/stopdots/src/counter.ts /Users/alexprinsen/playground/stopdots/src/style.css /Users/alexprinsen/playground/stopdots/public/icons.svg)",
+      "Bash(npx tsc *)"
+    ],
+    "additionalDirectories": [
+      "/Users/alexprinsen/playground/stopdots/src/assets"
+    ]
+  }
+}
